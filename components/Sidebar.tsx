@@ -9,6 +9,8 @@ import {
   Layers,
   Users,
   FileText,
+  Boxes,
+  UserCheck,
 } from "lucide-react";
 
 const menu = [
@@ -18,6 +20,8 @@ const menu = [
   { name: "Subjects", href: "/dashboard/subjects", icon: Layers },
   { name: "Teachers", href: "/dashboard/teachers", icon: Users },
   { name: "Reports", href: "/dashboard/reports", icon: FileText },
+  { name: "Batches", href: "/dashboard/batches", icon: Boxes },
+  { name: "Students", href: "/dashboard/students", icon: UserCheck },
 ];
 
 export default function Sidebar() {
@@ -65,10 +69,7 @@ export default function Sidebar() {
         })}
       </nav>
 
-      {/* FOOTER BUTTON */}
-      <button className="mt-10 w-full bg-blue-600 text-white py-2.5 rounded-lg text-sm font-medium hover:bg-blue-700 transition">
-        + Add New Batch
-      </button>
+    
     </aside>
   );
 }

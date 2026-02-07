@@ -87,7 +87,7 @@ export default function LoginPage() {
               className="w-full border rounded px-3 py-2"
             >
               <option value="admin">Admin</option>
-              <option value="teacher">Teacher</option>
+              <option value="teacher">Students</option>
             </select>
           </div>
 

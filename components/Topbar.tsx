@@ -53,7 +53,7 @@ export default function Topbar() {
           <div className="hidden sm:block">
             <p className="text-sm font-medium">Admin User</p>
             <p className="text-xs text-gray-500">Super Admin</p>
-          </div>
+          </div>6
         </div>
       </div>
     </header>
