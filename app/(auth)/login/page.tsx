@@ -16,13 +16,12 @@ export default function LoginPage() {
   setLoading(true);
 
   setTimeout(() => {
-    // ✅ STORE LOGIN STATE
+    // STORE LOGIN STATE
     document.cookie = "attendance_logged_in=true; path=/";
-
-    // ✅ STORE ROLE
+    //  STORE ROLE
     document.cookie = `attendance_role=${role}; path=/`;
 
-    // ✅ REDIRECT BASED ON ROLE
+    //  REDIRECT BASED ON ROLE
     if (role === "admin") {
       router.push("/dashboard");
     } else {
