@@ -37,7 +37,7 @@ export default function AttendanceTable() {
         <tbody>
           {students.map((student) => (
             <tr key={student.id} className="text-center">
-              <td className="border p-2">{student.roll}</td>
+              <td className="border p-2">{student.rollNo}</td>
               <td className="border p-2">{student.name}</td>
               <td className="border p-2">
                 {attendance[student.id] || "Absent"}
@@ -45,11 +45,10 @@ export default function AttendanceTable() {
               <td className="border p-2">
                 <button
                   onClick={() => toggleStatus(student.id)}
-                  className={`px-3 py-1 rounded text-white ${
-                    attendance[student.id] === "Present"
-                      ? "bg-red-500"
-                      : "bg-green-500"
-                  }`}
+                  className={`px-3 py-1 rounded text-white ${attendance[student.id] === "Present"
+                    ? "bg-red-500"
+                    : "bg-green-500"
+                    }`}
                 >
                   {attendance[student.id] === "Present"
                     ? "Mark Absent"

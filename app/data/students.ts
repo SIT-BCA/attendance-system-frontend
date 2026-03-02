@@ -1,7 +1,7 @@
 // data/students.ts
 
 export interface Student {
-  id: string;
+  id: number;
   rollNo: string;
   name: string;
   department: string; // MCA, BCA
@@ -11,7 +11,7 @@ export interface Student {
 
 export const students: Student[] = [
   {
-    id: "1",
+    id: 1,
     rollNo: "MCA23001",
     name: "Amit Kumar",
     department: "MCA",
@@ -19,7 +19,7 @@ export const students: Student[] = [
     attendance: 82,
   },
   {
-    id: "2",
+    id: 2,
     rollNo: "MCA22012",
     name: "Neha Singh",
     department: "MCA",
@@ -27,7 +27,7 @@ export const students: Student[] = [
     attendance: 68,
   },
   {
-    id: "3",
+    id: 3,
     rollNo: "BCA23007",
     name: "Rohit Sharma",
     department: "BCA",
