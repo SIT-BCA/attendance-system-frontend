@@ -2,6 +2,8 @@
 
 import { Search, Bell, Settings } from "lucide-react";
 import { usePathname } from "next/navigation";
+import {useSelectedProgram} from "@/app/lib/store/selected_program_store";
+import ProgramSelector from "@/components/ProgramSelector";
 
 const pageTitles: Record<string, string> = {
   "/dashboard": "Dashboard Overview",
@@ -38,6 +40,7 @@ export default function Topbar() {
 
       {/* RIGHT */}
       <div className="flex items-center gap-4">
+          <ProgramSelector/>
         <button className="p-2 rounded-lg hover:bg-gray-100">
           <Bell className="w-5 h-5 text-gray-600" />
         </button>

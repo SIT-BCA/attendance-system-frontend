@@ -12,10 +12,11 @@ import {
   Boxes,
   UserCheck,
 } from "lucide-react";
+import {useSelectedProgram} from "@/app/lib/store/selected_program_store";
 
 const menu = [
-  { name: "Dashboard", href: "/dashboard", icon: LayoutDashboard },
-  { name: "Programs", href: "/dashboard/programs", icon: BookOpen },
+  { name: "Dashboard", href: "/dashboard", icon: LayoutDashboard, showAlways: true },
+  { name: "Programs", href: "/dashboard/programs", icon: BookOpen, showAlways: true},
   { name: "Semesters", href: "/dashboard/semesters", icon: CalendarDays },
   { name: "Subjects", href: "/dashboard/subjects", icon: Layers },
   { name: "Teachers", href: "/dashboard/teachers", icon: Users },
@@ -26,6 +27,7 @@ const menu = [
 
 export default function Sidebar() {
   const pathname = usePathname();
+  const selectedProgram = useSelectedProgram((state) => state.selectedProgram);
 
   return (
     <aside className="w-64 min-h-screen bg-white border-r px-5 py-6">
@@ -49,6 +51,10 @@ export default function Sidebar() {
             item.href === "/dashboard"
               ? pathname === "/dashboard"
               : pathname.startsWith(item.href);
+
+          if (!item.showAlways && !selectedProgram) {
+              return undefined;
+          }
 
           return (
             <Link
